@@ -35,7 +35,7 @@ export default function BikeBusApp() {
   ];
 
   // Upcoming Rides (you can load from a JSON file or database later)
-  const [rides, setRides] = useState([
+  const [rides] = useState([
     { date: "09-03-2025", description: "Morning ride to school" },
     { date: "09-10-2025", description: "Morning ride to school" },
     { date: "09-17-2025", description: "Morning ride to school" },
@@ -45,7 +45,7 @@ export default function BikeBusApp() {
   ]);
 
     // Meeting Times (you can load from a JSON file or database later)
-  const [times, setTimes] = useState([
+  const [times] = useState([
     { time: "7:25 A.M.", description: "Meet at Rotolo Park."},
     { time: "7:30 A.M.", description: "Roll out."}, 
     { time: "7:40 A.M.", description: "Arrive at school."}
